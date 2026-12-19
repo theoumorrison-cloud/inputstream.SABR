@@ -2,15 +2,14 @@ name: Build
 
 on:
   push:
-    branches: [main]
-    tags: ['v*']
-  pull_request:
+    branches:
+      - piers-2113
   workflow_dispatch:
     inputs:
       all_platforms:
-        description: Build every platform, as for a release
+        description: Build every platform
         type: boolean
-        default: false
+        default: true
 
 env:
   ADDON_ID: inputstream.sabr
